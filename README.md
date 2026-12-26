@@ -49,7 +49,7 @@ Building performant software, distributed systems, and developer tools. Interest
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat-square&logo=github)](https://github.com/amodhakal/PolicyManager)
 
 - Built an insurance policy administration platform sustaining **13,600+ requests/sec** in load testing.
-- Implemented asynchronous processing with RabbitMQ, including crash recovery, bounded exponential backoff, and dead-letter handling.
+- Implemented asynchronous processing with RabbitMQ, including crash recovery, bounded exponential backoff, dead-letter queues.
 - Protected policyholder data using AES-GCM encryption and verified encrypted-data migrations before deployment.
 - Implemented JWT authorization, API rate limiting, and distributed tracing with OpenTelemetry.
 - Deployed on Azure with Kubernetes, achieving zero failed requests during rolling deployments.
@@ -156,8 +156,8 @@ Contributing bug fixes and regression tests to MariaDB's database engine through
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 - Developed Vue.js interfaces and healthcare simulation workflows on a 5-person Agile team.
-- Built hospital navigation, EHR workflows, patient-monitor interfaces, and note-taking functionality based on clinical educator feedback.
-- Reduced Vite build time by **78%, from approximately 127 seconds to 28 seconds**, through manual bundle splitting and dependency pre-bundling.
+- Built hospital navigation, EHR workflows, patient-monitor interfaces, and note-taking functionality based on clinical feedback.
+- Reduced Vite build time by **78%, to 28 seconds**, through manual bundle splitting and dependency pre-bundling.
 - Established automated testing and GitHub Actions CI checks, achieving **85%+ code coverage** with Vitest.
 
 ---
